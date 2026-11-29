@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4a63e8">
+<title>真假消息侦探社 · 信息侦探训练营</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+<div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand" data-act="home" role="button" tabindex="0" aria-label="回到首页">
+    <div class="brand-badge">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="27" cy="27" r="17" fill="#fff" stroke="#5a4ff0" stroke-width="5"/>
+        <path d="M39.5 39.5 L52 52" stroke="#5a4ff0" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="22" cy="25" r="2.6" fill="#2b3563"/>
+        <circle cx="32" cy="25" r="2.6" fill="#2b3563"/>
+        <path d="M22 32.5q5 4.5 10 0" stroke="#2b3563" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <strong>真假消息侦探社</strong>
+      <span>信息侦探训练营</span>
+    </div>
+  </div>
+  <div class="hud">
+    <div class="hud-chip hud-score">
+      <span>侦探积分</span><b id="score">0</b>
+    </div>
+    <div class="hud-chip hud-title">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="titleText">见习侦探</span>
+    </div>
+  </div>
+</header>
+
+<div class="progress-wrap">
+  <div class="progress-meta">
+    <span id="levelName">侦探训练营</span>
+    <span id="progressText">准备出发</span>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+</div>
+
+<main id="app"></main>
+
+<footer class="footnote">
+  本游戏全部案例均为虚构教学情境，不对应任何真实学校、人物或事件。游戏不需要登录，也不会收集个人信息。
+</footer>
+
+<div class="toast-layer" id="toastLayer" aria-live="polite"></div>
+<div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+<div class="modal-layer" id="modalLayer" hidden></div>
+
+<script src="cases.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
